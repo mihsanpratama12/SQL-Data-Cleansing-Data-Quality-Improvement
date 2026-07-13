@@ -1,2 +1,37 @@
-# SQL-Data-Cleansing-Data-Quality-Improvement
-This project demonstrates how raw customer data was cleaned and standardized using SQL. The dataset contained duplicate records, inconsistent text formatting, missing values, invalid emails, and inconsistent date formats.  The objective was to transform messy data into a clean dataset ready for reporting and analysis.
+Raw Dataset
+        ↓
+Data Profiling
+        ↓
+Identify Issues
+        ↓
+SQL Cleaning
+        ↓
+Validation
+        ↓
+Clean Dataset
+        ↓
+Business Summary
+
+SQL-Customer-Data-Cleansing/
+│
+├── README.md
+├── dataset/
+│   ├── customer_raw.csv
+│   └── customer_clean.csv
+│
+├── sql/
+│   ├── 01_create_table.sql
+│   ├── 02_insert_data.sql
+│   ├── 03_data_profiling.sql
+│   ├── 04_data_cleaning.sql
+│   ├── 05_validation.sql
+│   └── 06_final_query.sql
+│
+├── screenshots/
+│   ├── raw_data.png
+│   ├── profiling.png
+│   ├── cleaning.png
+│   ├── validation.png
+│   └── final_table.png
+│
+└── LICENSE
